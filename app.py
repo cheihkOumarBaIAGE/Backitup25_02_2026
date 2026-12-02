@@ -271,6 +271,7 @@ SCHOOL_MAPPINGS = {
         "M1IDC-UXDESIGN": "mba1ux-2627@ism.edu.sn",
         "M1IRSD": "mba1info-2627@ism.edu.sn",
         "M1PROJETS": "mba1projet-2627@ism.edu.sn",
+        "M2PROJETSSOIR": "mba2projetsoir-2627@ism.edu.sn",
         "M1PROJETSSOIR": "mba1projetsoir-2627@ism.edu.sn",
         "M1-MSSI": "mba1info-2627@ism.edu.sn",
         "MBA1-FINTECH": "mba1fintech-2627@ism.edu.sn",
